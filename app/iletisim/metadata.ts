@@ -1,12 +1,15 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'İletişim - Kavunlu Çubuklu Oda Kokusu | KARAKAR HOME',
-  description: 'Kavunlu oda kokusu siparişleri ve sorularınız için bize ulaşın. Telefon: 0545 181 40 40. Pendik / İstanbul adresimizden ziyaret edebilirsiniz.',
-  keywords: 'karakar home iletişim, oda kokusu sipariş, kavunlu oda kokusu satış, pendik oda kokusu',
+  title: "İletişim - Kavunlu Çubuklu Oda Kokusu",
+  description: "Kavunlu oda kokusu siparişleriniz ve sorularınız için bize ulaşın. Telefon, e-posta ve canlı destek ile hizmetinizdeyiz.",
+  keywords: "iletişim, kavunlu oda kokusu sipariş, müşteri hizmetleri, destek",
+  alternates: {
+    canonical: "https://kavunluodakokusu.com.tr/iletisim",
+  },
   openGraph: {
-    title: 'İletişim - Kavunlu Çubuklu Oda Kokusu | KARAKAR HOME',
-    description: 'Kavunlu oda kokusu siparişleri ve sorularınız için bize ulaşın. Telefon: 0545 181 40 40.',
-    url: 'https://kavunluodakokusu.com.tr/iletisim',
+    title: "İletişim - Kavunlu Çubuklu Oda Kokusu",
+    description: "Kavunlu oda kokusu siparişleriniz ve sorularınız için bize ulaşın.",
+    url: "https://kavunluodakokusu.com.tr/iletisim",
   },
 };

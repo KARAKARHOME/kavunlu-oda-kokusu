@@ -1,12 +1,15 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Ürün Detayları - Kavunlu Çubuklu Oda Kokusu 100ml | KARAKAR HOME',
-  description: '100ml kavunlu çubuklu oda kokusu teknik özellikleri, içerik analizi, kullanım talimatları ve sıkça sorulan sorular. 3-4 ay kalıcılık garantisi.',
-  keywords: '100ml oda kokusu, kavunlu oda kokusu özellikleri, çubuklu oda kokusu kullanımı, oda kokusu içeriği',
+  title: "Ürün Detayı - Kavunlu Çubuklu Oda Kokusu 100ml",
+  description: "Kavunlu çubuklu oda kokusu teknik özellikleri, kullanım talimatları ve detaylı ürün bilgileri. 100ml premium formül.",
+  keywords: "ürün detayı, kavunlu oda kokusu özellikleri, kullanım talimatları, 100ml oda kokusu",
+  alternates: {
+    canonical: "https://kavunluodakokusu.com.tr/urun-detayi",
+  },
   openGraph: {
-    title: 'Ürün Detayları - Kavunlu Çubuklu Oda Kokusu 100ml | KARAKAR HOME',
-    description: '100ml kavunlu çubuklu oda kokusu teknik özellikleri, içerik analizi, kullanım talimatları ve sıkça sorulan sorular.',
-    url: 'https://kavunluodakokusu.com.tr/urun-detayi',
+    title: "Ürün Detayı - Kavunlu Çubuklu Oda Kokusu",
+    description: "Kavunlu çubuklu oda kokusu teknik özellikleri ve kullanım talimatları.",
+    url: "https://kavunluodakokusu.com.tr/urun-detayi",
   },
 };

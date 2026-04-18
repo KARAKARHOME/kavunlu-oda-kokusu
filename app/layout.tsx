@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "tr_TR",
-    url: "https://www.karakarhome.com.tr/kavunlu-oda-kokusu",
+    url: "https://kavunluodakokusu.com.tr",
     siteName: "Kavunlu Çubuklu Oda Kokusu",
     title: "Kavunlu Çubuklu Oda Kokusu 100ml | KARAKAR HOME",
     description: "Doğal kavun esansıyla hazırlanan premium çubuklu oda kokusu. 100ml şişede sunulan, uzun süre kalıcı ferah koku.",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     description: "Doğal kavun esansıyla hazırlanan premium çubuklu oda kokusu. 100ml şişede sunulan, uzun süre kalıcı ferah koku.",
   },
   alternates: {
-    canonical: "https://www.karakarhome.com.tr/kavunlu-oda-kokusu",
+    canonical: "https://kavunluodakokusu.com.tr",
   },
   verification: {
     google: "google-site-verification-code",
@@ -68,7 +68,7 @@ export default function RootLayout({
         <link rel="icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
         <meta name="theme-color" content="#FFB5A7" />
-        <link rel="canonical" href="https://www.karakarhome.com.tr/kavunlu-oda-kokusu" />
+        <link rel="canonical" href="https://kavunluodakokusu.com.tr" />
       </head>
       <body className="min-h-full flex flex-col">
         <JsonLd />
